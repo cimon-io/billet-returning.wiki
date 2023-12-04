@@ -18,3 +18,9 @@
 16. Инфографика: Комбинация графиков, диаграмм, иконок и коротких текстовых блоков для визуального представления информации.
 17. Темплейт "Перед-и-После": Две смежные изображения для демонстрации изменений.
 18. Горизонтальные Блоки с Текстом и Картинкой: Ряд горизонтальных блоков, каждый с текстом и сопутствующей картинкой.
+
+
+Картинки теж можна:
+
+![DALL·E 2023-11-23 10 43 12 - Create an image of an AI character in a minimalist and stylized setting, inspired by Stanley Kubrick's cinematic style  The AI character is seated on ](https://github.com/cimon-io/billet-returning/assets/30642/d18c1c05-a63b-409e-bd2a-d95e34278ba7)
+
